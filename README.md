@@ -76,6 +76,8 @@ Setup guides in all 9 languages: [English](https://crewvineai.com/en/ai) · [简
 
 ## What it looks like
 
+<img src="assets/demo.gif" alt="Searching Crewvine for remote iOS engineer jobs and opening a posting" width="100%">
+
 | Search 300,000+ live jobs | Connect your AI in one step |
 |---|---|
 | <img src="assets/jobs.png" alt="Crewvine job search for remote iOS engineer roles"> | <img src="assets/ai.png" alt="Crewvine for AI: MCP and CLI setup"> |
