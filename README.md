@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://crewvineai.com"><img src="assets/home.png" alt="Crewvine — find a job with AI" width="100%"></a>
+</p>
+
 # Crewvine MCP server
 
 **Job search for your AI.** Crewvine is a remote [Model Context Protocol](https://modelcontextprotocol.io) server that lets Claude, ChatGPT, Cursor, Codex, VS Code, Gemini CLI and other MCP clients search **300,000+ active jobs in 180+ countries**. Results come back in 9 languages and link to the original employer posting.
@@ -70,6 +74,12 @@ Setup guides in all 9 languages: [English](https://crewvineai.com/en/ai) · [简
 
 ---
 
+## What it looks like
+
+| Search 300,000+ live jobs | Connect your AI in one step |
+|---|---|
+| <img src="assets/jobs.png" alt="Crewvine job search for remote iOS engineer roles"> | <img src="assets/ai.png" alt="Crewvine for AI: MCP and CLI setup"> |
+
 ## Tools
 
 Guests get three tools. Each tool takes an `action` plus `params`, which keeps the tool list short and saves tokens.
@@ -90,6 +100,8 @@ The older single-purpose tools still work: `search_jobs`, `get_job`, `similar_jo
 **With a Crewvine account (OAuth).** You can also save jobs, set alerts, keep resumes, prepare applications and use the community. Anything sent on your behalf needs your confirmation first. See the [setup guide](https://crewvineai.com/en/ai).
 
 ## Prefer a terminal?
+
+<img src="assets/cli.png" alt="Crewvine CLI searching remote iOS engineer jobs" width="100%">
 
 ```sh
 npm i -g crewvineai            # Node.js 22.12+
